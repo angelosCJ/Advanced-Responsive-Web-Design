@@ -1,0 +1,32 @@
+.container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: aliceblue;
+  flex-direction: column;
+}
+
+.panel {
+  display: grid;
+  width: 90%;
+  max-width: 1200px; /* optional but useful */
+  background: aqua;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+.box {
+  background: rgb(255, 255, 255);
+  height: 150px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: clamp(1rem, 2.5vw , 1.2rem);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
